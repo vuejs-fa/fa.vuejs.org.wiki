@@ -6,10 +6,10 @@ Please discuss the translation of the new words in an issue before updating this
 ## C
 1. CDN:  شبکه تحویل محتوا 
 1. CLI: واسط خط فرمان
-1. Component: قطعه کد
+1. Component: Component
 
 ## D
-1. Directive:  مشخصه دستوری
+1. Directive:  Directive
 
 ## E
 ## F
@@ -23,7 +23,7 @@ Please discuss the translation of the new words in an issue before updating this
 ## N
 ## O
 ## P
-1. Prop: مشخصه
+1. Prop: Prop
 
 ## Q
 ## R
@@ -31,7 +31,7 @@ Please discuss the translation of the new words in an issue before updating this
 
 ## S
 ## T
-1. Transition: افکت انتقالی
+1. Transition effect: افکت انتقالی
 
 ## U
 ## V
